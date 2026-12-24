@@ -2,6 +2,10 @@
 
 NSSM (Non-Sucking Service Manager) is a lightweight Windows service wrapper designed to run standard .exe files, scripts, and background daemons as native Windows services. Unlike sc.exe or srvany.exe, NSSM monitors process health in real time, automatically restarts crashed applications, and captures stdout / stderr logs with built-in rotation.
 
+
+Download from releases                
+https://github.com/nonsxxtm/NSSM/releases
+
 ✨ Core Capabilities
 
 • 🔄 Auto-Restart Crashed Windows Services — Monitors child processes and restarts failed applications automatically with configurable crash-loop throttling.
